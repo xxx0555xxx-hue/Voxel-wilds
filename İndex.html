@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+
+<html lang="tr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+
+<title>Voxel Wilds</title>
+
+<style>
+
+*{box-sizing:border-box}
+
+body{margin:0;overflow:hidden;background:#87ceeb;font-family:Arial}
+
+#hud{position:fixed;top:12px;left:12px;color:white;font-weight:bold;text-shadow:1px 2px 3px black;z-index:2}
+
+#controls{position:fixed;bottom:20px;left:0;right:0;display:flex;justify-content:space-between;padding:15px;z-index:3;pointer-events:none}
+
+.group{display:flex;gap:10px;align-items:end;pointer-events:auto}
+
+button{border:2px solid #ffffff88;background:#222a;color:white;border-radius:14px;padding:17px;font-size:16px;font-weight:bold;touch-action:none}
+
+#look{position:fixed;inset:0;z-index:1;touch-action:none}
+
+#hint{position:fixed;bottom:125px;left:0;right:0;text-align:center;color:white;text-shadow:1px 2px 3px black;pointer-events:none}
+
+</style>
+
+</head>
+
+<body>
+
+<div id="hud">VOXEL WILDS<br>Blok: <span id="count">0</span></div>
+
+<div id="hint">Ekranı sürükle: Bakışını değiştir</div>
+
+<div id="look"></div>
+
+<div id="controls">
+
+<div class="group">
+
+<button id="left">◀</button>
+
+<button id="right">▶</button>
+
+<button id="forward">▲</button>
